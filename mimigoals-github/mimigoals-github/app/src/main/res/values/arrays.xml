@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="quotes">
+        <item>Kichik qadamlar ham katta maqsadga olib boradi.</item>
+        <item>Bugun qilgan ishingiz ertangi muvaffaqiyatingiz poydevori.</item>
+        <item>Mukammallikni kutmang — boshlang!</item>
+        <item>Intizom — orzu bilan natija o‘rtasidagi ko‘prik.</item>
+        <item>Har kuni 1% yaxshilansangiz, yil oxirida boshqa odam bo‘lasiz.</item>
+        <item>Maqsad yozilsa, rejaga aylanadi.</item>
+        <item>Dam olish ham maqsad sari yo‘lning bir qismi.</item>
+    </string-array>
+    <string-array name="ach_titles">
+        <item>Birinchi qadam</item>
+        <item>Maqsad egasi</item>
+        <item>Maqsadlar qirolichasi</item>
+        <item>Boshlovchi</item>
+        <item>Mehnatkash</item>
+        <item>Fokus ustasi</item>
+        <item>Diqqat markazida</item>
+        <item>3 kunlik seriya</item>
+        <item>Haftalik seriya</item>
+    </string-array>
+    <string-array name="ach_descs">
+        <item>Birinchi maqsadni yarating</item>
+        <item>1 ta maqsadni bajaring</item>
+        <item>5 ta maqsadni bajaring</item>
+        <item>5 ta vazifani bajaring</item>
+        <item>25 ta vazifani bajaring</item>
+        <item>1 ta fokus sessiyasini tugating</item>
+        <item>10 ta fokus sessiyasini tugating</item>
+        <item>3 kun ketma-ket faol bo‘ling</item>
+        <item>7 kun ketma-ket faol bo‘ling</item>
+    </string-array>
+</resources>

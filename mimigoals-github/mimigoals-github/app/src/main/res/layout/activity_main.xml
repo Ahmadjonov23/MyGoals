@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?android:attr/actionBarSize"
+            android:background="@drawable/bg_header"
+            android:elevation="4dp"
+            android:theme="@android:style/ThemeOverlay.Material.Dark.ActionBar" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <include android:id="@+id/tabHome" layout="@layout/tab_home" />
+            <include android:id="@+id/tabGoals" layout="@layout/tab_goals" />
+            <include android:id="@+id/tabAnalytics" layout="@layout/tab_analytics" />
+            <include android:id="@+id/tabProfile" layout="@layout/tab_profile" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:background="@drawable/bg_nav"
+            android:elevation="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView android:id="@+id/navHome" style="@style/NavItem" android:text="@string/nav_home" />
+            <TextView android:id="@+id/navGoals" style="@style/NavItem" android:text="@string/nav_goals" />
+
+            <FrameLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1">
+
+                <ImageButton
+                    android:id="@+id/btnAdd"
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_fab"
+                    android:contentDescription="@string/add_choose_title"
+                    android:elevation="6dp"
+                    android:src="@drawable/ic_plus" />
+            </FrameLayout>
+
+            <TextView android:id="@+id/navAnalytics" style="@style/NavItem" android:text="@string/nav_analytics" />
+            <TextView android:id="@+id/navProfile" style="@style/NavItem" android:text="@string/nav_profile" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/snackHost"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp"
+        android:paddingBottom="76dp" />
+</FrameLayout>

@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MimiGoals</string>
+
+    <!-- Login -->
+    <string name="login_title">Kirish</string>
+    <string name="register_title">Ro‘yxatdan o‘tish</string>
+    <string name="login_subtitle">Maqsadlaringizni rejalashtirishni boshlang</string>
+    <string name="register_subtitle">Yangi foydalanuvchi qo‘shing</string>
+    <string name="hint_fullname">Ism va familiya</string>
+    <string name="hint_username">Login</string>
+    <string name="hint_password">Parol</string>
+    <string name="hint_password2">Parolni takrorlang</string>
+    <string name="btn_login">Kirish</string>
+    <string name="btn_register">Ro‘yxatdan o‘tish</string>
+    <string name="switch_to_register">Hisobingiz yo‘qmi? Ro‘yxatdan o‘ting</string>
+    <string name="switch_to_login">Hisobingiz bormi? Kiring</string>
+    <string name="err_name">Ism va familiyani kiriting</string>
+    <string name="err_username">Login kamida 3 ta belgidan iborat bo‘lsin</string>
+    <string name="err_password">Parol kamida 4 ta belgidan iborat bo‘lsin</string>
+    <string name="err_password2">Parollar bir xil emas</string>
+    <string name="err_exists">Bu login band, boshqasini tanlang</string>
+    <string name="err_wrong">Login yoki parol noto‘g‘ri</string>
+    <string name="msg_registered">Foydalanuvchi qo‘shildi. Endi kiring</string>
+    <string name="snack_ok">Yaxshi</string>
+
+    <!-- Umumiy -->
+    <string name="menu_logout">Chiqish</string>
+    <string name="welcome_toast">Xush kelibsiz, %1$s!</string>
+    <string name="bye_toast">Hisobdan chiqdingiz</string>
+    <string name="snack_deleted">O‘chirildi</string>
+    <string name="snack_undo">Qaytarish</string>
+    <string name="today">Bugun</string>
+
+    <!-- Navigatsiya -->
+    <string name="nav_home">Bosh sahifa</string>
+    <string name="nav_goals">Maqsadlar</string>
+    <string name="nav_analytics">Tahlil</string>
+    <string name="nav_profile">Profil</string>
+    <string name="hello">Salom, %1$s ♡</string>
+    <string name="add_choose_title">Nimani qo‘shamiz?</string>
+    <string name="add_goal_item">🎯 Yangi maqsad</string>
+    <string name="add_task_item">✅ Yangi vazifa</string>
+
+    <!-- Kategoriya / muddat / ustuvorlik -->
+    <string name="cat0">📚 O‘qish</string>
+    <string name="cat1">💗 Salomatlik</string>
+    <string name="cat2">🌿 O‘z-o‘ziga e’tibor</string>
+    <string name="cat3">💼 Ish</string>
+    <string name="cat4">⭐ Boshqa</string>
+    <string name="frame_all">Barchasi</string>
+    <string name="frame0">Kunlik</string>
+    <string name="frame1">Oylik</string>
+    <string name="frame2">Yillik</string>
+    <string name="prio0">Past</string>
+    <string name="prio1">O‘rta</string>
+    <string name="prio2">Yuqori</string>
+
+    <!-- Bosh sahifa -->
+    <string name="home_today_title">Bugungi vazifalar</string>
+    <string name="home_today_sub">%1$d / %2$d bajarildi</string>
+    <string name="quick_focus">⏱ Fokus</string>
+    <string name="quick_calendar">📅 Kalendar</string>
+    <string name="quick_awards">🏆 Yutuqlar</string>
+    <string name="quote_title">💜 Kun iqtibosi</string>
+    <string name="no_tasks_today">Bugun uchun vazifa yo‘q. “+” tugmasi bilan qo‘shing</string>
+    <string name="snack_goal_done">Maqsad bajarildi: %1$s 🎉</string>
+    <string name="home_list_title">Vazifalar ro‘yxati</string>
+
+    <!-- Maqsadlar -->
+    <string name="goals_title">Maqsadlarim</string>
+    <string name="no_goals">Bu bo‘limda maqsad yo‘q</string>
+    <string name="goal_meta">%1$s · %2$d / %3$d marta</string>
+    <string name="goal_done_badge">✔ Bajarildi</string>
+    <string name="btn_plus_one">+1</string>
+
+    <!-- Maqsad qo'shish -->
+    <string name="add_goal_title">Maqsad qo‘shish</string>
+    <string name="label_goal_title">Maqsad nomi</string>
+    <string name="hint_goal">Masalan: Yangi til o‘rganish…</string>
+    <string name="label_category">Kategoriya</string>
+    <string name="label_timeframe">Muddat</string>
+    <string name="label_target">Maqsad (necha marta)</string>
+    <string name="target_fmt">%1$d marta</string>
+    <string name="btn_create_goal">Maqsad yaratish ⭐</string>
+    <string name="err_goal_title">Maqsad nomini kiriting</string>
+    <string name="toast_goal_created">Maqsad yaratildi 🎯</string>
+
+    <!-- Vazifa qo'shish -->
+    <string name="add_task_title">Vazifa qo‘shish</string>
+    <string name="label_task_title">Vazifa nomi</string>
+    <string name="hint_task">Masalan: 20 bet kitob o‘qish</string>
+    <string name="label_due">Bajarish sanasi</string>
+    <string name="label_priority">Ustuvorlik</string>
+    <string name="label_add_to_goal">Maqsadga bog‘lash</string>
+    <string name="no_goal">Maqsadsiz</string>
+    <string name="btn_add_task">Vazifa qo‘shish +</string>
+    <string name="err_task_title">Vazifa nomini kiriting</string>
+    <string name="toast_task_added">Vazifa qo‘shildi ✅</string>
+    <string name="task_meta">📅 %1$s · %2$s</string>
+    <string name="task_meta_goal">📅 %1$s · %2$s · 🎯 %3$s</string>
+
+    <!-- Kalendar -->
+    <string name="calendar_title">Kalendar</string>
+    <string name="cal_day_title">%1$s — %2$d ta vazifa</string>
+    <string name="cal_no_tasks">Bu kunda vazifa yo‘q</string>
+    <string name="btn_add_task_day">+ Shu kunga vazifa</string>
+
+    <!-- Fokus -->
+    <string name="focus_title">Fokus rejimi</string>
+    <string name="focus_hint">Diqqatni jamlang, maqsadga yeting! ♡</string>
+    <string name="focus_time">Fokus vaqti</string>
+    <string name="focus_paused">Pauza</string>
+    <string name="focus_running">Diqqat…</string>
+    <string name="focus_cheer">⭐ Siz uddalaysiz! ♡</string>
+    <string name="focus_sessions">Bugungi sessiyalar: %1$d</string>
+    <string name="focus_done_toast">Sessiya tugadi! Ajoyib ish 🎉</string>
+    <string name="focus_duration_title">Fokus davomiyligi</string>
+    <string name="focus_min_fmt">%1$d daqiqa</string>
+    <string name="focus_saved">Davomiylik: %1$d daqiqa</string>
+
+    <!-- Tahlil -->
+    <string name="analytics_title">Tahlil</string>
+    <string name="period_week">Hafta</string>
+    <string name="period_month">Oy</string>
+    <string name="period_year">Yil</string>
+    <string name="overall_title">Umumiy natija</string>
+    <string name="an_total">Jami vazifalar: %1$d</string>
+    <string name="an_done">Bajarilgan: %1$d</string>
+    <string name="an_open">Jarayonda: %1$d</string>
+    <string name="chart_title">Samaradorlik grafigi</string>
+    <string name="top_cats_title">Top kategoriyalar</string>
+    <string name="no_data">Hozircha ma’lumot yo‘q</string>
+
+    <!-- Profil -->
+    <string name="stat_total_goals">Jami maqsad</string>
+    <string name="stat_completed">Bajarilgan</string>
+    <string name="stat_streak">Kunlik seriya</string>
+    <string name="journey_title">Mening yo‘lim</string>
+    <string name="journey_text">Har kuni kuchliroq bo‘layapsiz! ♡</string>
+    <string name="menu_my_goals">🎯 Maqsadlarim</string>
+    <string name="menu_my_tasks">📅 Kalendar va vazifalar</string>
+    <string name="menu_achievements">🏆 Yutuqlar</string>
+    <string name="menu_settings">⚙ Sozlamalar</string>
+    <string name="menu_about">ℹ Ilova haqida</string>
+    <string name="about_text">MimiGoals — kunlik, oylik va yillik maqsadlarni rejalashtirish, vazifalarni belgilash va fokus rejimi uchun shaxsiy yordamchi. Ma’lumotlar faqat shu qurilmada saqlanadi.</string>
+
+    <!-- Yutuqlar -->
+    <string name="ach_title">Yutuqlar</string>
+    <string name="ach_count">%1$d ta yutuq ochildi</string>
+    <string name="ach_sub">Davom eting, siz ajoyibsiz! ♡</string>
+    <string name="ach_all">Hammasi</string>
+    <string name="ach_g0">Maqsad</string>
+    <string name="ach_g1">Vazifa</string>
+    <string name="ach_g2">Fokus</string>
+    <string name="ach_g3">Seriya</string>
+    <string name="ach_locked">🔒 Yopiq</string>
+    <string name="ach_open">✔ Ochilgan</string>
+
+    <!-- Sozlamalar -->
+    <string name="settings_title">Sozlamalar</string>
+    <string name="sec_prefs">Ilova sozlamalari</string>
+    <string name="sec_notif_types">Bildirishnoma turlari</string>
+    <string name="sec_data">Ma’lumotlar</string>
+    <string name="set_notifications">Bildirishnomalar</string>
+    <string name="set_sound">Ovoz va tebranish</string>
+    <string name="set_language">Til: O‘zbekcha</string>
+    <string name="notif_tasks">Vazifa eslatmalari</string>
+    <string name="notif_goals">Maqsad yangiliklari</string>
+    <string name="notif_quotes">Motivatsion iqtiboslar</string>
+    <string name="notif_streak">Seriya ogohlantirishlari</string>
+    <string name="btn_clear_all">Barcha ma’lumotni o‘chirish</string>
+    <string name="btn_logout">Chiqish</string>
+    <string name="dlg_reset_title">Ishonchingiz komilmi?</string>
+    <string name="dlg_reset_msg">Barcha maqsad, vazifa va natijalar o‘chadi.</string>
+    <string name="dlg_yes">Ha, o‘chirish</string>
+    <string name="dlg_no">Bekor qilish</string>
+    <string name="saved_toast">Saqlandi</string>
+    <string name="reset_done">Ma’lumotlar tozalandi</string>
+</resources>

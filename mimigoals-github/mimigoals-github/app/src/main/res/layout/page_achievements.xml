@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout style="@style/Card">
+
+            <TextView
+                android:id="@+id/tvAchCount"
+                style="@style/CardTitle"
+                android:layout_gravity="center_horizontal"
+                android:textSize="20sp" />
+
+            <TextView
+                style="@style/CardSub"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="12dp"
+                android:text="@string/ach_sub" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <RadioGroup
+                    android:id="@+id/rgAch"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/rbAchAll"
+                        style="@style/Chip" android:checked="true"
+                        android:tag="-1"
+                        android:text="@string/ach_all" />
+
+                    <RadioButton
+                        android:id="@+id/rbAch0"
+                        style="@style/Chip"
+                        android:tag="0"
+                        android:text="@string/ach_g0" />
+
+                    <RadioButton
+                        android:id="@+id/rbAch1"
+                        style="@style/Chip"
+                        android:tag="1"
+                        android:text="@string/ach_g1" />
+
+                    <RadioButton
+                        android:id="@+id/rbAch2"
+                        style="@style/Chip"
+                        android:tag="2"
+                        android:text="@string/ach_g2" />
+
+                    <RadioButton
+                        android:id="@+id/rbAch3"
+                        style="@style/Chip"
+                        android:tag="3"
+                        android:text="@string/ach_g3" />
+                </RadioGroup>
+            </HorizontalScrollView>
+
+            <LinearLayout
+                android:id="@+id/llBadges"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="vertical" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

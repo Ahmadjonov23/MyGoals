@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout style="@style/Card">
+
+            <TextView
+                style="@style/CardTitle"
+                android:text="@string/label_goal_title"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/etGoalTitle"
+                style="@style/Field"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="16dp"
+                android:hint="@string/hint_goal"
+                android:inputType="textCapSentences" />
+
+            <TextView
+                style="@style/CardTitle"
+                android:layout_marginBottom="8dp"
+                android:text="@string/label_category"
+                android:textSize="15sp" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <RadioGroup
+                    android:id="@+id/rgCat"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/rbCat0"
+                        style="@style/Chip" android:checked="true"
+                        android:tag="0"
+                        android:text="@string/cat0" />
+
+                    <RadioButton
+                        android:id="@+id/rbCat1"
+                        style="@style/Chip"
+                        android:tag="1"
+                        android:text="@string/cat1" />
+
+                    <RadioButton
+                        android:id="@+id/rbCat2"
+                        style="@style/Chip"
+                        android:tag="2"
+                        android:text="@string/cat2" />
+
+                    <RadioButton
+                        android:id="@+id/rbCat3"
+                        style="@style/Chip"
+                        android:tag="3"
+                        android:text="@string/cat3" />
+
+                    <RadioButton
+                        android:id="@+id/rbCat4"
+                        style="@style/Chip"
+                        android:tag="4"
+                        android:text="@string/cat4" />
+                </RadioGroup>
+            </HorizontalScrollView>
+
+            <TextView
+                style="@style/CardTitle"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="8dp"
+                android:text="@string/label_timeframe"
+                android:textSize="15sp" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <RadioGroup
+                    android:id="@+id/rgFrame"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/rbFr0"
+                        style="@style/Chip"
+                        android:tag="0"
+                        android:text="@string/frame0" />
+
+                    <RadioButton
+                        android:id="@+id/rbFr1"
+                        style="@style/Chip" android:checked="true"
+                        android:tag="1"
+                        android:text="@string/frame1" />
+
+                    <RadioButton
+                        android:id="@+id/rbFr2"
+                        style="@style/Chip"
+                        android:tag="2"
+                        android:text="@string/frame2" />
+                </RadioGroup>
+            </HorizontalScrollView>
+
+            <TextView
+                style="@style/CardTitle"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="8dp"
+                android:text="@string/label_target"
+                android:textSize="15sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnTargetMinus"
+                    style="@style/OutlineButton"
+                    android:layout_width="52dp"
+                    android:paddingLeft="0dp"
+                    android:paddingRight="0dp"
+                    android:text="−"
+                    android:textSize="22sp" />
+
+                <TextView
+                    android:id="@+id/tvTarget"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:textColor="@color/text"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/btnTargetPlus"
+                    style="@style/OutlineButton"
+                    android:layout_width="52dp"
+                    android:paddingLeft="0dp"
+                    android:paddingRight="0dp"
+                    android:text="+"
+                    android:textSize="22sp" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnCreateGoal"
+                style="@style/PrimaryButton"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="22dp"
+                android:text="@string/btn_create_goal" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

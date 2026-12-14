@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout style="@style/Card">
+
+            <TextView
+                style="@style/CardTitle"
+                android:text="@string/label_task_title"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/etTaskTitle"
+                style="@style/Field"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="16dp"
+                android:hint="@string/hint_task"
+                android:inputType="textCapSentences" />
+
+            <TextView
+                style="@style/CardTitle"
+                android:layout_marginBottom="8dp"
+                android:text="@string/label_due"
+                android:textSize="15sp" />
+
+            <Button
+                android:id="@+id/btnDue"
+                style="@style/OutlineButton"
+                android:layout_width="match_parent"
+                android:drawableLeft="@drawable/ic_calendar"
+                android:drawableTint="@color/primary"
+                android:paddingLeft="16dp" />
+
+            <TextView
+                style="@style/CardTitle"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="8dp"
+                android:text="@string/label_priority"
+                android:textSize="15sp" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <RadioGroup
+                    android:id="@+id/rgPrio"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/rbPr0"
+                        style="@style/Chip"
+                        android:tag="0"
+                        android:text="@string/prio0" />
+
+                    <RadioButton
+                        android:id="@+id/rbPr1"
+                        style="@style/Chip" android:checked="true"
+                        android:tag="1"
+                        android:text="@string/prio1" />
+
+                    <RadioButton
+                        android:id="@+id/rbPr2"
+                        style="@style/Chip"
+                        android:tag="2"
+                        android:text="@string/prio2" />
+                </RadioGroup>
+            </HorizontalScrollView>
+
+            <TextView
+                style="@style/CardTitle"
+                android:layout_marginTop="16dp"
+                android:text="@string/label_add_to_goal"
+                android:textSize="15sp" />
+
+            <RadioGroup
+                android:id="@+id/rgGoalPick"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <Button
+                android:id="@+id/btnAddTask"
+                style="@style/PrimaryButton"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="22dp"
+                android:text="@string/btn_add_task" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
